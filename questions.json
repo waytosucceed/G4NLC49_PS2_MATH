@@ -1,0 +1,195 @@
+{
+  "heading": "Analog to digital time conversion",
+  "topics": [
+    {
+        "heading": "Analog to digital time conversion",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Ruby eats breakfast at the time shown in the clock. Tell the time shown in clock<br><img width='30%' src='./assests/images/question/30.png'>",
+    "options": [
+      {"text": "8:15 PM"},
+      {"text": "9:15 PM"},
+      {"text": "9:15 AM"},
+      {"text": "8:15 AM"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "He went to play outside in the afternoon at 5. What is the correct time?",
+    "options": [
+      {"text": "5 AM"},
+      {"text": "5 PM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Ruby goes to sleep at night usually in the time shown in the clock below. What is the time?<br><img width='30%' src='./assests/images/question/31.png'>",
+    "options": [
+      {"text": "8:11 PM"},
+      {"text": "8:10 PM"},
+      {"text": "8:10 AM"},
+      {"text": "8:11 AM"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Ruby is riding the bicycle home from school in the afternoon. The clock shows 3. What time is it?",
+    "options": [
+      {"text": "3 PM"},
+      {"text": "3 AM"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Ruby is helping her uncle in the garden in the morning. The clock shows:<br><img width='30%' src='./assests/images/question/32.png'>",
+    "options": [
+      {"text": "10 PM"},
+      {"text": "10 AM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A clock shows this time at noon, what time is it?<br><img width='30%' src='./assests/images/question/33.png'>",
+    "options": [
+      {"text": "12 AM"},
+      {"text": "12 PM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "A digital clock shows this time in the morning. What time is it?<br><img width='30%' src='./assests/images/question/34.png'>",
+    "options": [
+      {"text": "6 PM"},
+      {"text": "6 AM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Ruby is getting dressed in the morning. The clock in his room shows:<br><img width='30%' src='./assests/images/question/35.png'>",
+    "options": [
+      {"text": "11 AM"},
+      {"text": "11 PM"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What time is shown in the clock at night?<br><img width='30%' src='./assests/images/question/36.png'>",
+    "options": [
+      {"text": "11:30 AM"},
+      {"text": "11:30 PM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What time is shown on the clock in the early morning?<br><img width='30%' src='./assests/images/question/37.png'>",
+    "options": [
+      {"text": "4:00 AM"},
+      {"text": "4:00 PM"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "An analog clock shows 10 AM in the morning. What is the time in a 24 hour clock?",
+    "options": [
+      {"text": "22:00"},
+      {"text": "10:00"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "In the evening at 5, Ruby went out for his piano class. Help him to find the time in 24 hour clock.",
+    "options": [
+      {"text": "05:00"},
+      {"text": "17:00"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "When Ruby looks at clock in evening, it shows this time. Help him find the digital time.<br><img width='30%' src='./assests/images/question/38.png'>",
+    "options": [
+      {"text": "17:15"},
+      {"text": "5:45"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "In the evening at 3, Ruby went out with friends. What is the digital time?",
+    "options": [
+      {"text": "03:00"},
+      {"text": "15:00"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the digital time of 12 midnight?",
+    "options": [
+      {"text": "12:00"},
+      {"text": "00:00"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "What is the time 8:45 PM in 24 hour clock?",
+    "options": [
+      {"text": "08:45"},
+      {"text": "20:45"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Convert the digital time 21:30 to analog time.",
+    "options": [
+      {"text": "9:30 AM"},
+      {"text": "9:30 PM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Convert the time 11:30 to analog time.",
+    "options": [
+      {"text": "11:30 AM"},
+      {"text": "11:30 PM"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Convert 19:50 to the analog time.",
+    "options": [
+      {"text": "6:50 AM"},
+      {"text": "6:50 PM"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Convert the 24 hour time 14:15 to analog time.",
+    "options": [
+      {"text": "2:15 AM"},
+      {"text": "2:15 PM"}
+    ],
+    "answer": 1
+  }
+]
+
+      }
+  ]
+}
